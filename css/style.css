@@ -1,0 +1,112 @@
+:root {
+    --honda-red: #cc0000;
+    --honda-black: #000000;
+    --honda-white: #ffffff;
+    --honda-gray: #f4f4f4;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    color: var(--honda-black);
+    background-color: var(--honda-white);
+    overflow-x: hidden;
+}
+
+.bg-danger {
+    background-color: var(--honda-red) !important;
+}
+
+.text-danger {
+    color: var(--honda-red) !important;
+}
+
+.btn-danger {
+    background-color: var(--honda-red);
+    border-color: var(--honda-red);
+    padding: 10px 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-danger:hover {
+    background-color: #b30000;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(204, 0, 0, 0.3);
+}
+
+.btn-outline-danger {
+    color: var(--honda-red);
+    border-color: var(--honda-red);
+    padding: 10px 25px;
+    font-weight: 600;
+}
+
+.btn-outline-danger:hover {
+    background-color: var(--honda-red);
+    border-color: var(--honda-red);
+}
+
+.navbar-brand span {
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--honda-red) !important;
+}
+
+/* Hero Section */
+.hero-section {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://wallpaperaccess.com/full/1591147.jpg');
+    background-size: cover;
+    background-position: center;
+    color: var(--honda-white);
+    display: flex;
+    align-items: center;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+/* Forms */
+.form-control {
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0.25rem rgba(204, 0, 0, 0.25);
+    border-color: var(--honda-red);
+}
+
+.auth-card {
+    max-width: 500px;
+    margin: 50px auto;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+    animation: fadeIn 1s ease-out;
+}
